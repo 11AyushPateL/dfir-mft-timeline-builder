@@ -1,0 +1,6 @@
+Timestamp,FullPath,UpdateReasons
+2026-12-14 02:29:44.0000000,\Users\ayush\Downloads\invoice.pdf.exe,File create
+2026-12-14 02:31:20.0000000,\Users\ayush\AppData\Local\Temp\update.exe,File create
+2026-12-14 03:02:10.0000000,\Users\ayush\AppData\Local\Temp\payload.7z,File create
+2026-12-14 03:20:00.0000000,\Windows\Temp\stage2.exe,File delete
+2026-12-14 03:21:44.0000000,\Users\ayush\AppData\Local\Temp\update.exe,File delete
